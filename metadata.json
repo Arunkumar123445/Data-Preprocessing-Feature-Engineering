@@ -1,0 +1,6 @@
+{
+  "name": "House Price ML Studio",
+  "description": "A comprehensive machine learning dashboard for predicting house prices and customer churn, with interactive visualizations, preprocessing diagnostics, and source code export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

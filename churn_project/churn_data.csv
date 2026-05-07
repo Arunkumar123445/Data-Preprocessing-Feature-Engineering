@@ -1,0 +1,51 @@
+customer_id,gender,tenure,contract,monthly_charges,total_charges,churn
+1,Female,1,Month-to-month,29.85,29.85,No
+2,Male,34,One year,56.95,1889.5,No
+3,Male,2,Month-to-month,53.85,108.15,Yes
+4,Male,45,One year,42.3,1840.75,No
+5,Female,2,Month-to-month,70.7,151.65,Yes
+6,Female,8,Month-to-month,99.65,820.5,Yes
+7,Male,22,Month-to-month,89.1,1949.4,No
+8,Female,10,Month-to-month,29.75,301.9,No
+9,Female,28,Month-to-month,104.8,3046.05,Yes
+10,Male,62,One year,56.15,3487.95,No
+11,Male,13,Month-to-month,49.95,587.45,No
+12,Male,16,Two year,18.95,326.8,No
+13,Male,58,One year,100.35,5681.1,No
+14,Female,49,Month-to-month,103.7,5036.3,Yes
+15,Male,25,Month-to-month,105.5,2686.05,No
+16,Female,69,Two year,113.25,7895.15,No
+17,Female,52,One year,20.65,1022.95,No
+18,Male,71,Two year,106.7,7382.25,No
+19,Female,10,Month-to-month,29.75,301.9,No
+20,Female,21,Month-to-month,79.85,163.6,No
+21,Male,1,Month-to-month,39.65,39.65,Yes
+22,Male,12,One year,19.8,202.25,No
+23,Female,1,Month-to-month,20.15,20.15,No
+24,Female,58,Two year,59.9,3505.1,No
+25,Male,49,Month-to-month,85.05,4156.45,No
+26,Female,30,Month-to-month,55.0,1712.15,No
+27,Male,47,Month-to-month,99.35,4749.15,Yes
+28,Male,1,Month-to-month,30.2,30.2,Yes
+29,Female,72,Two year,115.1,8233.0,No
+30,Female,17,Month-to-month,64.7,1093.1,Yes
+31,Male,71,Two year,117.45,8306.05,No
+32,Male,1,Month-to-month,20.65,20.65,No
+33,Female,27,Month-to-month,90.45,2491.5,No
+34,Male,1,Month-to-month,20.2,20.2,No
+35,Male,46,One year,45.2,2065.15,No
+36,Female,38,Month-to-month,99.15,3741.2,No
+37,Male,5,Month-to-month,69.5,341.6,Yes
+38,Female,2,Month-to-month,44.75,94.5,No
+39,Male,34,Month-to-month,85.25,2874.45,Yes
+40,Female,11,Month-to-month,24.95,265.1,No
+41,Female,49,Month-to-month,103.7,5036.3,No
+42,Male,70,Two year,64.85,4541.2,No
+43,Female,63,Month-to-month,110.45,7082.5,Yes
+44,Female,13,Month-to-month,76.2,981.45,No
+45,Female,13,Month-to-month,76.2,981.45,No
+46,Male,12,Month-to-month,49.85,590.25,No
+47,Male,2,Month-to-month,70.5,141.0,Yes
+48,Female,31,Month-to-month,80.55,2471.6,No
+49,Female,2,Month-to-month,70.5,141.0,No
+50,Female,62,One year,56.15,3487.95,No
